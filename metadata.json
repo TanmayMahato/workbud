@@ -1,0 +1,8 @@
+{
+  "name": "WorkBud",
+  "description": "An autonomous AI execution companion that helps you plan, predict, execute, and adapt your daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
